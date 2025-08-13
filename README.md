@@ -1,0 +1,1 @@
+Complexity, randomness, and length are kkey to password strength. Longer, random, and varied-character passwords resist brute force and dictionary attacks effectively. Using passphrases and enabling multi-factor authentication significantly improves security.
